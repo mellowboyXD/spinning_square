@@ -1,0 +1,5 @@
+SPINNING RECTANGLE
+
+A simple rectangle that rotates about its center.
+
+Run `build.sh` and execute `./spin`.
